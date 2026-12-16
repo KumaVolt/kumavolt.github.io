@@ -273,6 +273,38 @@
             align-items: center;
         }
 
+
+        .k-header .games-link {
+            position: absolute;
+            right: clamp(14px, 4vw, 64px);
+            padding: 10px 14px;
+            font: 700 14px monospace;
+            text-decoration: none;
+            color: #141416;
+            border: 1px solid #141416;
+            border-radius: 3px;
+        }
+        .k-header .games-link:hover, .k-header .games-link:focus-visible {
+            color: var(--main-color);
+            background: #141416;
+        }
+        #games {
+            padding: 10px 20px 60px;
+            scroll-margin-top: 155px;
+        }
+        #games h2 { text-align: center; text-transform: uppercase; }
+        #games .project-shot img { aspect-ratio: 16 / 9; object-position: center; }
+        #games .links { display: flex; flex-wrap: wrap; gap: 12px; }
+        #games .links a { padding-block: 4px; margin-right: 4px; }
+        #games .links a:first-child { color: var(--main-color); }
+        @media (max-width: 520px) {
+            .k-header { justify-content: flex-start; }
+            .site-name h1 { font-size: 13px; }
+            .k-header .games-link { padding: 9px 10px; font-size: 13px; }
+            #games .project-list { grid-template-columns: minmax(0, 1fr); }
+        }
+        @media (min-width: 960px) { #games .project-list:has(li:nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
         .site-name h1 {
             font-family: 'Montserrat', sans-serif;
             font-size: 15px;
@@ -736,6 +768,7 @@
                     <a href="/">Miquel de la Fuente</a>
                 </h1>
             </div>
+            <a class="games-link" href="https://games.kumavolt.dev/">Games ↗</a>
         </header>
         <!-- <nav class="k-navigation">
             <ul>
@@ -822,6 +855,52 @@
                         <div class="links">
                             <a href="https://encheo.kumavolt.dev/" target="_blank" rel="noopener">Website</a>
                             <a href="https://github.com/KumaVolt/encheo" target="_blank" rel="noopener">Source</a>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <section id="games" aria-labelledby="games-title">
+                <h2 id="games-title">Browser games</h2>
+                <p class="section-intro">
+                    Play solo or invite friends. Find controls, player reviews and a place to send me feedback on
+                    <a href="https://games.kumavolt.dev/">KumaVolt Games</a>.
+                </p>
+                <ul class="project-list">
+                    <li class="project">
+                        <a class="project-shot" href="https://games.kumavolt.dev/info/riftline/" tabindex="-1">
+                            <img src="https://games.kumavolt.dev/media/riftline.jpg" width="1280" height="720" loading="lazy" alt="A view of Fjord Station in Riftline">
+                        </a>
+                        <h3><a href="https://games.kumavolt.dev/info/riftline/">Riftline</a></h3>
+                        <p class="meta">Tactical multiplayer · 1–6 players</p>
+                        <p>Hold a mountain relay with your team or break through its defenses. Share a room code with friends, or practice against bots.</p>
+                        <div class="links">
+                            <a href="https://riftline.games.kumavolt.dev/" aria-label="Play Riftline">Play now</a>
+                            <a href="https://games.kumavolt.dev/info/riftline/#reviews">Reviews &amp; feedback</a>
+                        </div>
+                    </li>
+                    <li class="project">
+                        <a class="project-shot" href="https://games.kumavolt.dev/info/dead-tide/" tabindex="-1">
+                            <img src="https://games.kumavolt.dev/media/dead-tide.jpg" width="1280" height="720" loading="lazy" alt="The storm over the North Sea harbor in Dead Tide">
+                        </a>
+                        <h3><a href="https://games.kumavolt.dev/info/dead-tide/">Dead Tide</a></h3>
+                        <p class="meta">Survival horror · Single player</p>
+                        <p>Follow a distress call through a flooded harbor. Restore the power, rescue your crew and make it to the last boat.</p>
+                        <div class="links">
+                            <a href="https://dead-tide.games.kumavolt.dev/" aria-label="Play Dead Tide">Play now</a>
+                            <a href="https://games.kumavolt.dev/info/dead-tide/#reviews">Reviews &amp; feedback</a>
+                        </div>
+                    </li>
+                    <li class="project">
+                        <a class="project-shot" href="https://games.kumavolt.dev/info/spectral/" tabindex="-1">
+                            <img src="https://games.kumavolt.dev/media/spectral.jpg" width="1280" height="720" loading="lazy" alt="A little wind spirit in the grass in Spectral">
+                        </a>
+                        <h3><a href="https://games.kumavolt.dev/info/spectral/">Spectral</a></h3>
+                        <p class="meta">Arcade action · Single player</p>
+                        <p>Gather the wind and guide wandering shadows into circles of light. Watch the valley regain its color one wave at a time.</p>
+                        <div class="links">
+                            <a href="https://spectral.games.kumavolt.dev/" aria-label="Play Spectral">Play now</a>
+                            <a href="https://games.kumavolt.dev/info/spectral/#reviews">Reviews &amp; feedback</a>
                         </div>
                     </li>
                 </ul>
