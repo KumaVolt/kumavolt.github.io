@@ -338,9 +338,9 @@
         #games .links a { padding-block: 4px; margin-right: 4px; }
         #games .links a:first-child { color: var(--main-color); }
         @media (max-width: 520px) {
-            .k-header { justify-content: flex-start; }
             .site-name { font-size: 13px; }
-            .k-header .games-link { padding: 9px 10px; font-size: 13px; }
+            /* No room next to the name. The intro button right below leads to the games. */
+            .k-header .games-link { display: none; }
             #games .project-list { grid-template-columns: minmax(0, 1fr); }
         }
         @media (min-width: 960px) { #games .project-list:has(li:nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
