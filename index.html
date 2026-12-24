@@ -6,9 +6,9 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, minimum-scale=1.0, initial-scale=1.0">
-    <title>Miquel de la Fuente (KumaVolt) | Application Developer</title>
+    <title>Free browser games and open-source apps | KumaVolt</title>
 
-    <meta name="description" content="Miquel de la Fuente (KumaVolt), application developer in the Netherlands. Builds open-source Rust tools: GitChrono and Encheo.">
+    <meta name="description" content="Play free browser games with no download, and get open-source Rust apps: the Git client GitChrono and the media player Encheo. Made by Miquel de la Fuente.">
     <meta name="author" content="Miquel de la Fuente">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://kumavolt.dev/">
@@ -16,8 +16,8 @@
     <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt">
 
     <meta property="og:type" content="profile">
-    <meta property="og:title" content="Miquel de la Fuente (KumaVolt) | Application Developer">
-    <meta property="og:description" content="Application developer in the Netherlands. Builds open-source Rust tools: GitChrono and Encheo.">
+    <meta property="og:title" content="Free browser games and open-source apps | KumaVolt">
+    <meta property="og:description" content="Play free browser games with no download, and get open-source Rust apps: the Git client GitChrono and the media player Encheo. Made by Miquel de la Fuente.">
     <meta property="og:image" content="https://kumavolt.dev/assets/images/site_screenhot.png">
     <meta property="og:image:alt" content="Portfolio of Miquel de la Fuente (KumaVolt)">
     <meta property="og:url" content="https://kumavolt.dev/">
@@ -30,8 +30,8 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@KumaVolt">
     <meta name="twitter:creator" content="@KumaVolt">
-    <meta name="twitter:title" content="Miquel de la Fuente (KumaVolt) | Application Developer">
-    <meta name="twitter:description" content="Application developer in the Netherlands. Builds open-source Rust tools: GitChrono and Encheo.">
+    <meta name="twitter:title" content="Free browser games and open-source apps | KumaVolt">
+    <meta name="twitter:description" content="Play free browser games with no download, and get open-source Rust apps: the Git client GitChrono and the media player Encheo. Made by Miquel de la Fuente.">
     <meta name="twitter:image:alt" content="Portfolio of Miquel de la Fuente (KumaVolt)">
 
     <script type="application/ld+json">
@@ -39,7 +39,7 @@
         "@context": "https://schema.org",
         "@type": "ProfilePage",
         "url": "https://kumavolt.dev/",
-        "dateModified": "2026-10-28",
+        "dateModified": "2026-12-24",
         "mainEntity": {
             "@type": "Person",
             "@id": "https://kumavolt.dev/#miquel",
@@ -88,6 +88,46 @@
                 "url": "https://encheo.kumavolt.dev/",
                 "applicationCategory": "MultimediaApplication",
                 "operatingSystem": "Windows, macOS, Linux, Android",
+                "author": { "@id": "https://kumavolt.dev/#miquel" }
+            },
+            {
+                "@type": ["VideoGame", "WebApplication"],
+                "name": "Riftline",
+                "description": "Tactical 3 v 3 browser shooter with breakable walls, for 1 to 6 players.",
+                "url": "https://games.kumavolt.dev/info/riftline/",
+                "applicationCategory": "GameApplication",
+                "operatingSystem": "Any",
+                "isAccessibleForFree": true,
+                "author": { "@id": "https://kumavolt.dev/#miquel" }
+            },
+            {
+                "@type": ["VideoGame", "WebApplication"],
+                "name": "Dead Tide",
+                "description": "Survival horror browser game in a flooded North Sea harbor.",
+                "url": "https://games.kumavolt.dev/info/dead-tide/",
+                "applicationCategory": "GameApplication",
+                "operatingSystem": "Any",
+                "isAccessibleForFree": true,
+                "author": { "@id": "https://kumavolt.dev/#miquel" }
+            },
+            {
+                "@type": ["VideoGame", "WebApplication"],
+                "name": "Spectral",
+                "description": "Arcade action browser game about a small wind spirit.",
+                "url": "https://games.kumavolt.dev/info/spectral/",
+                "applicationCategory": "GameApplication",
+                "operatingSystem": "Any",
+                "isAccessibleForFree": true,
+                "author": { "@id": "https://kumavolt.dev/#miquel" }
+            },
+            {
+                "@type": ["VideoGame", "WebApplication"],
+                "name": "Tales of Elaris",
+                "description": "Action RPG browser game with four heroes.",
+                "url": "https://games.kumavolt.dev/info/elaris/",
+                "applicationCategory": "GameApplication",
+                "operatingSystem": "Any",
+                "isAccessibleForFree": true,
                 "author": { "@id": "https://kumavolt.dev/#miquel" }
             }
         ]
@@ -289,7 +329,7 @@
             background: #141416;
         }
         #games {
-            padding: 10px 20px 60px;
+            padding: 50px 20px 10px;
             scroll-margin-top: 155px;
         }
         #games h2 { text-align: center; text-transform: uppercase; }
@@ -299,13 +339,15 @@
         #games .links a:first-child { color: var(--main-color); }
         @media (max-width: 520px) {
             .k-header { justify-content: flex-start; }
-            .site-name h1 { font-size: 13px; }
+            .site-name { font-size: 13px; }
             .k-header .games-link { padding: 9px 10px; font-size: 13px; }
             #games .project-list { grid-template-columns: minmax(0, 1fr); }
         }
         @media (min-width: 960px) { #games .project-list:has(li:nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
-        .site-name h1 {
+        .site-name a { color: inherit; text-decoration: none; }
+        .site-name {
+            font-weight: bold;
             font-family: 'Montserrat', sans-serif;
             font-size: 15px;
             text-transform: uppercase;
@@ -349,6 +391,38 @@
         .k-footer .copyright {
             margin: 50px auto;
         }
+
+        #intro {
+            background-color: #ff554d;
+            color: #141416;
+            padding: 44px 20px 48px;
+            text-align: center;
+        }
+        #intro h1 {
+            max-width: 750px;
+            margin: 0 auto 12px;
+            font-size: clamp(28px, 6.4vw, 44px);
+            line-height: 1.15;
+            text-wrap: balance;
+        }
+        #intro p {
+            max-width: 560px;
+            margin: 0 auto 24px;
+            line-height: 1.6;
+        }
+        #intro .jump {
+            display: inline-block;
+            margin: 0 4px 8px;
+            padding: 12px 18px;
+            font: 700 15px monospace;
+            text-decoration: none;
+            color: #fff;
+            background: #141416;
+            border: 1px solid #141416;
+            border-radius: 3px;
+        }
+        #intro .jump.second { color: #141416; background: transparent; }
+        #intro .jump:hover, #intro .jump:focus-visible { color: var(--main-color); background: #141416; }
 
         #about {
             /* background-color: #B4D2E8; */
@@ -610,6 +684,7 @@
         }
 
         #projects {
+            scroll-margin-top: 120px;
             padding: 50px 20px;
         }
 
@@ -764,9 +839,7 @@
     <div class="k-viewport">
         <header class="k-header">
             <div class="site-name">
-                <h1>
-                    <a href="/">Miquel de la Fuente</a>
-                </h1>
+                <a href="/">Miquel de la Fuente</a>
             </div>
             <a class="games-link" href="https://games.kumavolt.dev/">Games ↗</a>
         </header>
@@ -786,8 +859,107 @@
 
         <main class="k-main">
 
+            <section id="intro">
+                <h1>Free browser games and open-source apps</h1>
+                <p>Four games to play right here in your browser, and two native apps. No download needed for the games, and no account.</p>
+                <a class="jump" href="#games">Play a game</a>
+                <a class="jump second" href="#projects">See the apps</a>
+            </section>
+
+            <section id="games" aria-labelledby="games-title">
+                <h2 id="games-title">Browser games</h2>
+                <p class="section-intro">
+                    Play solo or invite friends. Find controls, player reviews and a place to send me feedback on
+                    <a href="https://games.kumavolt.dev/">KumaVolt Games</a>.
+                </p>
+                <ul class="project-list">
+                    <li class="project">
+                        <a class="project-shot" href="https://games.kumavolt.dev/info/riftline/" tabindex="-1">
+                            <img src="https://games.kumavolt.dev/media/riftline.jpg" width="1280" height="720" loading="lazy" alt="A view of Fjord Station in Riftline">
+                        </a>
+                        <h3><a href="https://games.kumavolt.dev/info/riftline/">Riftline</a></h3>
+                        <p class="meta">Tactical multiplayer · 1–6 players</p>
+                        <p>Hold a mountain relay with your team or break through its defenses. Share a room code with friends, or practice against bots.</p>
+                        <div class="links">
+                            <a href="https://riftline.games.kumavolt.dev/" aria-label="Play Riftline">Play now</a>
+                            <a href="https://games.kumavolt.dev/info/riftline/#reviews">Reviews &amp; feedback</a>
+                        </div>
+                    </li>
+                    <li class="project">
+                        <a class="project-shot" href="https://games.kumavolt.dev/info/dead-tide/" tabindex="-1">
+                            <img src="https://games.kumavolt.dev/media/dead-tide.jpg" width="1280" height="720" loading="lazy" alt="The storm over the North Sea harbor in Dead Tide">
+                        </a>
+                        <h3><a href="https://games.kumavolt.dev/info/dead-tide/">Dead Tide</a></h3>
+                        <p class="meta">Survival horror · Single player · In Dutch</p>
+                        <p>Follow a distress call through a flooded harbor. Restore the power, rescue your crew and make it to the last boat.</p>
+                        <div class="links">
+                            <a href="https://dead-tide.games.kumavolt.dev/" aria-label="Play Dead Tide">Play now</a>
+                            <a href="https://games.kumavolt.dev/info/dead-tide/#reviews">Reviews &amp; feedback</a>
+                        </div>
+                    </li>
+                    <li class="project">
+                        <a class="project-shot" href="https://games.kumavolt.dev/info/spectral/" tabindex="-1">
+                            <img src="https://games.kumavolt.dev/media/spectral.jpg" width="1280" height="720" loading="lazy" alt="A little wind spirit in the grass in Spectral">
+                        </a>
+                        <h3><a href="https://games.kumavolt.dev/info/spectral/">Spectral</a></h3>
+                        <p class="meta">Arcade action · Single player</p>
+                        <p>Gather the wind and guide wandering shadows into circles of light. Watch the valley regain its color one wave at a time.</p>
+                        <div class="links">
+                            <a href="https://spectral.games.kumavolt.dev/" aria-label="Play Spectral">Play now</a>
+                            <a href="https://games.kumavolt.dev/info/spectral/#reviews">Reviews &amp; feedback</a>
+                        </div>
+                    </li>
+                    <li class="project">
+                        <a class="project-shot" href="https://games.kumavolt.dev/info/elaris/" tabindex="-1">
+                            <img src="https://games.kumavolt.dev/media/elaris.jpg" width="1280" height="720" loading="lazy" alt="Mira fighting a shadow on the flower-lined mill path">
+                        </a>
+                        <h3><a href="https://games.kumavolt.dev/info/elaris/">Tales of Elaris</a></h3>
+                        <p class="meta">Action RPG · Single player · In Dutch</p>
+                        <p>When the storm bell claims her brother’s name, Mira sets sail with three companions. Switch heroes mid-combo and decide who takes the last ferry home.</p>
+                        <div class="links">
+                            <a href="https://elaris.games.kumavolt.dev/" aria-label="Play Tales of Elaris">Play now</a>
+                            <a href="https://games.kumavolt.dev/info/elaris/#reviews">Reviews &amp; feedback</a>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <section id="projects">
+                <h2>Open-source apps</h2>
+                <p class="section-intro">
+                    Free, native apps I'm building in Rust outside of work. More on <a href="https://github.com/KumaVolt" target="_blank" rel="noopener">GitHub</a>.
+                </p>
+
+                <ul class="project-list">
+                    <li class="project">
+                        <a class="project-shot" href="https://gitchrono.com" target="_blank" rel="noopener" tabindex="-1">
+                            <img src="assets/images/projects/gitchrono.jpg" width="1400" height="907" loading="lazy" alt="GitChrono with repository tabs, a colorful commit graph, commit details and the built-in terminal">
+                        </a>
+                        <h3><a href="https://gitchrono.com" target="_blank" rel="noopener">GitChrono</a></h3>
+                        <p class="meta">Rust · Apache-2.0 · v0.4.1 (alpha)</p>
+                        <p>A fast, native Git client. Colorful commit graph, line-level staging and diffs, GPU-rendered with gpui. Uses gitoxide for reading history, so 85k-commit repos stay fast.</p>
+                        <div class="links">
+                            <a href="https://gitchrono.com" target="_blank" rel="noopener">Website</a>
+                            <a href="https://github.com/KumaVolt/GitChrono" target="_blank" rel="noopener">Source</a>
+                        </div>
+                    </li>
+                    <li class="project">
+                        <a class="project-shot" href="https://encheo.kumavolt.dev/" target="_blank" rel="noopener" tabindex="-1">
+                            <img src="assets/images/projects/encheo.jpg" width="1400" height="875" loading="lazy" alt="Encheo's home screen with Continue Watching and recently added films">
+                        </a>
+                        <h3><a href="https://encheo.kumavolt.dev/" target="_blank" rel="noopener">Encheo</a></h3>
+                        <p class="meta">Rust · MPL-2.0 · v0.6.0 (preview)</p>
+                        <p>An open-source media player for Windows, macOS, Linux, Android and Google TV. Plex, Jellyfin, Emby and network shares in one library, with every file played as it is, up to 4K HDR.</p>
+                        <div class="links">
+                            <a href="https://encheo.kumavolt.dev/" target="_blank" rel="noopener">Website</a>
+                            <a href="https://github.com/KumaVolt/encheo" target="_blank" rel="noopener">Source</a>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
             <section id="about">
-                <h2>Hello World! <br> I am an application developer</h2>
+                <h2>Hello World! <br> I am Miquel, an application developer</h2>
 
                 <div class="terminal" role="region" aria-label="About Miquel">
                     <div class="terminal-bar">
@@ -824,98 +996,6 @@
 <span class="dim"># This terminal works: try help, ls -la or open encheo. It is full of easter eggs.</span>
 </span><span id="term-out" aria-live="polite"></span><span class="term-line"><span class="user">miquel@kumavolt</span> <span class="path" id="term-cwd">~</span> % <input id="term-input" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Type a command, for example ls or help"><span class="cursor" aria-hidden="true"></span></span></pre>
                 </div>
-            </section>
-
-            <section id="projects">
-                <h2>Current projects</h2>
-                <p class="section-intro">
-                    Open-source tools I'm building in Rust outside of work. More on <a href="https://github.com/KumaVolt" target="_blank" rel="noopener">GitHub</a>.
-                </p>
-
-                <ul class="project-list">
-                    <li class="project">
-                        <a class="project-shot" href="https://gitchrono.com" target="_blank" rel="noopener" tabindex="-1">
-                            <img src="assets/images/projects/gitchrono.jpg" width="1400" height="907" loading="lazy" alt="GitChrono with repository tabs, a colorful commit graph, commit details and the built-in terminal">
-                        </a>
-                        <h3><a href="https://gitchrono.com" target="_blank" rel="noopener">GitChrono</a></h3>
-                        <p class="meta">Rust · Apache-2.0 · v0.4.1 (alpha)</p>
-                        <p>A fast, native Git client. Colorful commit graph, line-level staging and diffs, GPU-rendered with gpui. Uses gitoxide for reading history, so 85k-commit repos stay fast.</p>
-                        <div class="links">
-                            <a href="https://gitchrono.com" target="_blank" rel="noopener">Website</a>
-                            <a href="https://github.com/KumaVolt/GitChrono" target="_blank" rel="noopener">Source</a>
-                        </div>
-                    </li>
-                    <li class="project">
-                        <a class="project-shot" href="https://encheo.kumavolt.dev/" target="_blank" rel="noopener" tabindex="-1">
-                            <img src="assets/images/projects/encheo.jpg" width="1400" height="875" loading="lazy" alt="Encheo's home screen with Continue Watching and recently added films">
-                        </a>
-                        <h3><a href="https://encheo.kumavolt.dev/" target="_blank" rel="noopener">Encheo</a></h3>
-                        <p class="meta">Rust · MPL-2.0 · v0.6.0 (preview)</p>
-                        <p>An open-source media player for Windows, macOS, Linux, Android and Google TV. Plex, Jellyfin, Emby and network shares in one library, with every file played as it is, up to 4K HDR.</p>
-                        <div class="links">
-                            <a href="https://encheo.kumavolt.dev/" target="_blank" rel="noopener">Website</a>
-                            <a href="https://github.com/KumaVolt/encheo" target="_blank" rel="noopener">Source</a>
-                        </div>
-                    </li>
-                </ul>
-            </section>
-
-            <section id="games" aria-labelledby="games-title">
-                <h2 id="games-title">Browser games</h2>
-                <p class="section-intro">
-                    Play solo or invite friends. Find controls, player reviews and a place to send me feedback on
-                    <a href="https://games.kumavolt.dev/">KumaVolt Games</a>.
-                </p>
-                <ul class="project-list">
-                    <li class="project">
-                        <a class="project-shot" href="https://games.kumavolt.dev/info/riftline/" tabindex="-1">
-                            <img src="https://games.kumavolt.dev/media/riftline.jpg" width="1280" height="720" loading="lazy" alt="A view of Fjord Station in Riftline">
-                        </a>
-                        <h3><a href="https://games.kumavolt.dev/info/riftline/">Riftline</a></h3>
-                        <p class="meta">Tactical multiplayer · 1–6 players</p>
-                        <p>Hold a mountain relay with your team or break through its defenses. Share a room code with friends, or practice against bots.</p>
-                        <div class="links">
-                            <a href="https://riftline.games.kumavolt.dev/" aria-label="Play Riftline">Play now</a>
-                            <a href="https://games.kumavolt.dev/info/riftline/#reviews">Reviews &amp; feedback</a>
-                        </div>
-                    </li>
-                    <li class="project">
-                        <a class="project-shot" href="https://games.kumavolt.dev/info/dead-tide/" tabindex="-1">
-                            <img src="https://games.kumavolt.dev/media/dead-tide.jpg" width="1280" height="720" loading="lazy" alt="The storm over the North Sea harbor in Dead Tide">
-                        </a>
-                        <h3><a href="https://games.kumavolt.dev/info/dead-tide/">Dead Tide</a></h3>
-                        <p class="meta">Survival horror · Single player</p>
-                        <p>Follow a distress call through a flooded harbor. Restore the power, rescue your crew and make it to the last boat.</p>
-                        <div class="links">
-                            <a href="https://dead-tide.games.kumavolt.dev/" aria-label="Play Dead Tide">Play now</a>
-                            <a href="https://games.kumavolt.dev/info/dead-tide/#reviews">Reviews &amp; feedback</a>
-                        </div>
-                    </li>
-                    <li class="project">
-                        <a class="project-shot" href="https://games.kumavolt.dev/info/spectral/" tabindex="-1">
-                            <img src="https://games.kumavolt.dev/media/spectral.jpg" width="1280" height="720" loading="lazy" alt="A little wind spirit in the grass in Spectral">
-                        </a>
-                        <h3><a href="https://games.kumavolt.dev/info/spectral/">Spectral</a></h3>
-                        <p class="meta">Arcade action · Single player</p>
-                        <p>Gather the wind and guide wandering shadows into circles of light. Watch the valley regain its color one wave at a time.</p>
-                        <div class="links">
-                            <a href="https://spectral.games.kumavolt.dev/" aria-label="Play Spectral">Play now</a>
-                            <a href="https://games.kumavolt.dev/info/spectral/#reviews">Reviews &amp; feedback</a>
-                        </div>
-                    </li>
-                    <li class="project">
-                        <a class="project-shot" href="https://games.kumavolt.dev/info/elaris/" tabindex="-1">
-                            <img src="https://games.kumavolt.dev/media/elaris.jpg" width="1280" height="720" loading="lazy" alt="Mira fighting a shadow on the flower-lined mill path">
-                        </a>
-                        <h3><a href="https://games.kumavolt.dev/info/elaris/">Tales of Elaris</a></h3>
-                        <p class="meta">Action RPG · Single player</p>
-                        <p>When the storm bell claims her brother’s name, Mira sets sail with three companions. Switch heroes mid-combo and decide who takes the last ferry home.</p>
-                        <div class="links">
-                            <a href="https://elaris.games.kumavolt.dev/" aria-label="Play Tales of Elaris">Play now</a>
-                            <a href="https://games.kumavolt.dev/info/elaris/#reviews">Reviews &amp; feedback</a>
-                        </div>
-                    </li>
-                </ul>
             </section>
 
         </main>

@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://kumavolt.dev/sitemap.xml
+Sitemap: https://games.kumavolt.dev/sitemap.xml

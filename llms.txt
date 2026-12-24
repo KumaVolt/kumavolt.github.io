@@ -17,6 +17,15 @@
 - [GitChrono](https://gitchrono.com): Fast, native Git client in Rust with a colorful commit graph, line-level staging and diffs, GPU-rendered with gpui. Apache-2.0, alpha. Source: https://github.com/KumaVolt/GitChrono
 - [Encheo](https://encheo.kumavolt.dev/): Open-source media player for Windows, macOS, Linux, Android and Google TV. Plex, Jellyfin, Emby and network shares (SMB, NFS, WebDAV, SFTP, FTP, DLNA) in one library; plays files directly, including 4K HDR. Rust, Slint and libmpv. MPL-2.0, preview. Source: https://github.com/KumaVolt/encheo
 
+## Browser games
+
+Free to play in the browser, no download or account. Overview: https://games.kumavolt.dev/
+
+- [Riftline](https://games.kumavolt.dev/info/riftline/): Tactical 3 v 3 browser shooter with breakable walls, for 1 to 6 players.
+- [Dead Tide](https://games.kumavolt.dev/info/dead-tide/): Survival horror browser game in a flooded North Sea harbor. In-game text is in Dutch.
+- [Spectral](https://games.kumavolt.dev/info/spectral/): Arcade action browser game about a small wind spirit.
+- [Tales of Elaris](https://games.kumavolt.dev/info/elaris/): Action RPG browser game with four heroes. In-game text is in Dutch.
+
 ## Profiles
 
 - [GitHub](https://github.com/KumaVolt)
